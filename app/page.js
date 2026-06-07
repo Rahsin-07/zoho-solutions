@@ -8,7 +8,7 @@ import Process from '@/components/Process'
 import CaseStudies from '@/components/CaseStudies'
 import Testimonials from '@/components/Testimonials'
 import Resources from '@/components/Resources'
-import DiscoveryCall from '@/components/DiscoveryCall'
+// import DiscoveryCall from '@/components/DiscoveryCall'
 import Contact from '@/components/Contact'
 import FAQ from '@/components/FAQ'
 import Footer from '@/components/Footer'
@@ -42,7 +42,7 @@ export default function ZohoSolutionsByIndustryPage() {
         <CaseStudies />
         <Testimonials />
         <Resources />
-        <DiscoveryCall />
+        {/* <DiscoveryCall /> */}
         <Contact />
         <FAQ />
       </main>

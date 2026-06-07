@@ -124,7 +124,7 @@ export default function Resources() {
 
                   <h3 className="rs-title" style={{
                     fontSize: '1.05rem', fontWeight: 800, marginBottom: 10,
-                    color: '#0b1220', fontFamily: 'Plus Jakarta Sans,sans-serif',
+                    color: '#0b1220', fontFamily: 'inter Sans,sans-serif',
                     lineHeight: 1.35, letterSpacing: '-0.012em', transition: 'color 0.3s',
                   }}>{a.title}</h3>
 
@@ -136,7 +136,7 @@ export default function Resources() {
                   <div style={{
                     display: 'inline-flex', alignItems: 'center', gap: 6,
                     fontSize: '0.84rem', fontWeight: 700, color: a.color,
-                    fontFamily: 'Plus Jakarta Sans,sans-serif',
+                    fontFamily: 'inter Sans,sans-serif',
                   }}>
                     Read article <i className="bi bi-arrow-right rs-arrow" style={{ transition: 'transform 0.28s var(--ease-out)' }} />
                   </div>

@@ -73,7 +73,7 @@ export default function DiscoveryCall() {
             </span>
 
             <h2 style={{
-              fontFamily: 'Plus Jakarta Sans,sans-serif',
+              fontFamily: 'inter Sans,sans-serif',
               fontSize: 'clamp(1.9rem, 4vw, 2.9rem)', fontWeight: 800,
               color: '#fff', marginBottom: 18, letterSpacing: '-0.022em', lineHeight: 1.12,
             }}>
@@ -122,7 +122,7 @@ export default function DiscoveryCall() {
                   </div>
                   <div>
                     <div style={{
-                      fontFamily: 'Plus Jakarta Sans,sans-serif', fontWeight: 800,
+                      fontFamily: 'inter Sans,sans-serif', fontWeight: 800,
                       fontSize: '0.96rem', color: '#fff', marginBottom: 2, letterSpacing: '-0.01em',
                     }}>{v.title}</div>
                     <div style={{
@@ -186,7 +186,7 @@ export default function DiscoveryCall() {
                   width: 84, height: 84, borderRadius: '50%',
                   background: 'linear-gradient(135deg, #2563eb, #dc2626, #f59e0b)',
                   display: 'flex', alignItems: 'center', justifyContent: 'center',
-                  fontFamily: 'Plus Jakarta Sans,sans-serif', fontWeight: 800,
+                  fontFamily: 'inter Sans,sans-serif', fontWeight: 800,
                   fontSize: '2rem', color: '#fff',
                   boxShadow: '0 18px 40px rgba(245,158,11,0.30)',
                   position: 'relative', flexShrink: 0,
@@ -203,7 +203,7 @@ export default function DiscoveryCall() {
                 </div>
                 <div>
                   <div style={{
-                    fontFamily: 'Plus Jakarta Sans,sans-serif', fontWeight: 800,
+                    fontFamily: 'inter Sans,sans-serif', fontWeight: 800,
                     fontSize: '1.35rem', color: '#fff', letterSpacing: '-0.014em',
                   }}>Arul Raj</div>
                   <div style={{
@@ -231,7 +231,7 @@ export default function DiscoveryCall() {
                     borderRight: i < arr.length - 1 ? '1px solid rgba(255,255,255,0.10)' : 'none',
                   }}>
                     <div style={{
-                      fontFamily: 'Plus Jakarta Sans,sans-serif', fontWeight: 800,
+                      fontFamily: 'inter Sans,sans-serif', fontWeight: 800,
                       fontSize: '1.6rem', color: c.c, lineHeight: 1, marginBottom: 4,
                     }}>{c.v}</div>
                     <div style={{

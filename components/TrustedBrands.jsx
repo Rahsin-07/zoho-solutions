@@ -3,16 +3,16 @@ import { useEffect, useRef } from 'react'
 
 // Trust strip — businesses whose dashboards we've shipped
 const brands = [
-  { name: 'Rank Me Now', alt: 'Rank Me Now logo' },
-  { name: 'Innoval Digital Solutions', alt: 'Innoval Digital Solutions logo' },
-  { name: 'Banana Life', alt: 'Banana Life logo' },
-  { name: 'MB Logistics', alt: 'MB Logistics logo' },
-  { name: 'Cflow', alt: 'Cflow logo' },
-  { name: 'Camp Monk', alt: 'Camp Monk logo' },
-  { name: 'Shiv Tours & Travels', alt: 'Shiv Tours And Travels Tirunelveli logo' },
-  { name: 'TN Spaces · True North Co', alt: 'TN Spaces by True North Co logo' },
-  { name: 'Image Star', alt: 'Image Star Chennai logo' },
-  { name: 'Brite Decking', alt: 'Brite Decking Australia logo' },
+  { name: 'Rank Me Now', alt: 'Rank Me Now logo', src: '/rank-me-now-logo.webp' },
+  { name: 'Innoval Digital Solutions', alt: 'Innoval Digital Solutions logo', src: '/innoval-logo.png' },
+  { name: 'Banana Life', alt: 'Banana Life logo', src: '/banana_life_logo.jfif.jpeg' },
+  { name: 'MB Logistics', alt: 'MB Logistics logo', src: '/mb-logistics-logo.jfif.jpeg' },
+  { name: 'Cflow', alt: 'Cflow logo', src: '/cflow-logo.jfif.jpeg' },
+  { name: 'Camp Monk', alt: 'Camp Monk logo', src: '/camp-monk-logo.jfif.jpeg' },
+  { name: 'Shiv Tours & Travels', alt: 'Shiv Tours And Travels Tirunelveli logo', src: '/shiv-tours-and-travels-logo.png' },
+  { name: 'TN Spaces · True North Co', alt: 'TN Spaces by True North Co logo', src: '/tn-spaces-logo.png' },
+  { name: 'Image Star', alt: 'Image Star Chennai logo', src: '/image-star-logo.png' },
+  { name: 'Brite Decking', alt: 'Brite Decking Australia logo', src: '/brite-decking-logo.png' },
 ]
 
 const tcolors = ['#2563eb', '#dc2626', '#f59e0b']
@@ -67,17 +67,38 @@ export default function TrustedBrands() {
                     e.currentTarget.style.boxShadow = ''
                   }}
                 >
+                  {/* Circular logo on the left */}
                   <div style={{
-                    width: 34, height: 34, borderRadius: 8,
-                    background: 'var(--grad-tri)', color: '#fff',
+                    width: 40, height: 40, borderRadius: '50%',
+                    background: '#fff', border: '1px solid #e8e3dc',
                     display: 'flex', alignItems: 'center', justifyContent: 'center',
-                    fontFamily: 'Plus Jakarta Sans,sans-serif', fontWeight: 800,
-                    fontSize: '0.95rem', flexShrink: 0,
+                    overflow: 'hidden', flexShrink: 0,
                   }}>
-                    {b.name.charAt(0)}
+                    <img
+                      src={b.src}
+                      alt={b.alt}
+                      loading="lazy"
+                      style={{ width: '100%', height: '100%', objectFit: 'contain', padding: 4 }}
+                      onError={e => {
+                        e.currentTarget.style.display = 'none'
+                        e.currentTarget.nextElementSibling.style.display = 'flex'
+                      }}
+                    />
+                    {/* Fallback letter badge (only if image fails) */}
+                    <span style={{
+                      display: 'none', width: '100%', height: '100%',
+                      alignItems: 'center', justifyContent: 'center',
+                      background: 'var(--grad-tri)', color: '#fff',
+                      fontFamily: 'inter Sans,sans-serif', fontWeight: 800,
+                      fontSize: '0.95rem',
+                    }}>
+                      {b.name.charAt(0)}
+                    </span>
                   </div>
+
+                  {/* Brand name */}
                   <span style={{
-                    fontFamily: 'Plus Jakarta Sans,sans-serif', fontWeight: 700,
+                    fontFamily: 'inter Sans,sans-serif', fontWeight: 700,
                     fontSize: '0.95rem', color: '#0b1220', whiteSpace: 'nowrap',
                   }}>{b.name}</span>
                 </div>

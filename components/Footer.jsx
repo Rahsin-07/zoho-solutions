@@ -69,7 +69,7 @@ export default function Footer() {
             <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 16 }}>
               <LogoMark />
               <span style={{
-                fontFamily: 'Plus Jakarta Sans,sans-serif', fontWeight: 800,
+                fontFamily: 'inter Sans,sans-serif', fontWeight: 800,
                 fontSize: '1.45rem', color: '#fff', letterSpacing: '-0.018em',
               }}>ZoFlowX</span>
             </div>
@@ -150,7 +150,7 @@ export default function Footer() {
           {/* Industries */}
           <div className="col-md-6 col-lg-3">
             <h5 style={{
-              fontFamily: 'Plus Jakarta Sans,sans-serif', fontWeight: 800,
+              fontFamily: 'inter Sans,sans-serif', fontWeight: 800,
               fontSize: '0.95rem', color: '#fff', marginBottom: 18,
               letterSpacing: '-0.01em',
             }}>Industries We Serve</h5>
@@ -173,7 +173,7 @@ export default function Footer() {
           {/* Company + Related */}
           <div className="col-md-6 col-lg-2">
             <h5 style={{
-              fontFamily: 'Plus Jakarta Sans,sans-serif', fontWeight: 800,
+              fontFamily: 'inter Sans,sans-serif', fontWeight: 800,
               fontSize: '0.95rem', color: '#fff', marginBottom: 18, letterSpacing: '-0.01em',
             }}>Company</h5>
             <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 28px 0', display: 'flex', flexDirection: 'column', gap: 9 }}>
@@ -192,7 +192,7 @@ export default function Footer() {
             </ul>
 
             <h5 style={{
-              fontFamily: 'Plus Jakarta Sans,sans-serif', fontWeight: 800,
+              fontFamily: 'inter Sans,sans-serif', fontWeight: 800,
               fontSize: '0.95rem', color: '#fff', marginBottom: 18, letterSpacing: '-0.01em',
             }}>Related Pages</h5>
             <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 9 }}>
@@ -214,7 +214,7 @@ export default function Footer() {
           {/* Cities + CTA */}
           <div className="col-lg-3">
             <h5 style={{
-              fontFamily: 'Plus Jakarta Sans,sans-serif', fontWeight: 800,
+              fontFamily: 'inter Sans,sans-serif', fontWeight: 800,
               fontSize: '0.95rem', color: '#fff', marginBottom: 18, letterSpacing: '-0.01em',
             }}>Indian Cities We Serve</h5>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
@@ -249,7 +249,7 @@ export default function Footer() {
               border: '1px solid rgba(255,255,255,0.10)',
               borderRadius: 14,
             }}>
-              <div style={{ fontFamily: 'Plus Jakarta Sans,sans-serif', fontWeight: 800, fontSize: '0.88rem', color: '#fff', marginBottom: 4 }}>
+              <div style={{ fontFamily: 'inter Sans,sans-serif', fontWeight: 800, fontSize: '0.88rem', color: '#fff', marginBottom: 4 }}>
                 Ready to start?
               </div>
               <div style={{ fontFamily: 'Inter,sans-serif', fontSize: '0.82rem', color: 'rgba(255,255,255,0.7)', marginBottom: 10, lineHeight: 1.55 }}>
@@ -257,7 +257,7 @@ export default function Footer() {
               </div>
               <a href="#contact" style={{
                 display: 'inline-flex', alignItems: 'center', gap: 6,
-                fontFamily: 'Plus Jakarta Sans,sans-serif', fontWeight: 700,
+                fontFamily: 'inter Sans,sans-serif', fontWeight: 700,
                 fontSize: '0.84rem', color: '#fcd34d', textDecoration: 'none',
                 transition: 'gap 0.28s',
               }}

@@ -1,7 +1,9 @@
 'use client'
 import { useEffect, useRef } from 'react'
 
-// Section 3 — Industry-Specific Zoho Solutions (turnkey + in-progress + coming soon)
+const BOOKING_URL = 'https://arul-zoflowx.zohobookings.in/#/Zoho_Consultation'
+
+// Section 3: Industry-Specific Zoho Solutions (turnkey + in-progress + coming soon)
 const solutions = [
   {
     status: 'LIVE',
@@ -9,7 +11,7 @@ const solutions = [
     color: '#2563eb',
     icon: 'bi-airplane-fill',
     title: 'Zoho CRM for Travel Agencies',
-    desc: 'A fully wired solution for booking workflows, itinerary management, B2B agent portals and automated customer follow-ups — built and ready to deploy.',
+    desc: 'A fully wired solution for booking workflows, itinerary management, B2B agent portals and automated customer follow-ups, built and ready to deploy.',
     cta: 'Explore Travel CRM',
     apps: ['Zoho CRM', 'Zoho Books', 'Zoho Flow', 'Zoho Sign'],
   },
@@ -20,7 +22,7 @@ const solutions = [
     icon: 'bi-bag-fill',
     title: 'Zoho for D2C E-commerce Brands',
     desc: 'Combined into one revenue engine for direct-to-consumer brands: Zoho Commerce, Inventory, Marketing Automation and Subscriptions.',
-    cta: 'See what we are building',
+    cta: 'Discuss your build',
     apps: ['Zoho Commerce', 'Inventory', 'Marketing', 'Subscriptions'],
   },
   {
@@ -29,8 +31,8 @@ const solutions = [
     color: '#f59e0b',
     icon: 'bi-people-fill',
     title: 'Zoho for HR & Recruitment Firms',
-    desc: 'End-to-end hiring automation from posting jobs to tracking candidates to rolling out offers — with Zoho Recruit, Zoho Creator and Zoho Sign.',
-    cta: 'Join the waitlist',
+    desc: 'End-to-end hiring automation from posting jobs to tracking candidates to rolling out offers, with Zoho Recruit, Zoho Creator and Zoho Sign.',
+    cta: 'Talk to an expert',
     apps: ['Zoho Recruit', 'Zoho Creator', 'Zoho Sign', 'Zoho People'],
   },
 ]
@@ -60,11 +62,11 @@ export default function SolutionLibrary() {
               Don't see exactly your industry? <span className="grad-blue-red">We've probably built it</span>
             </h2>
             <p className="section-sub">
-              In addition to the general categories above, we've already built turnkey Zoho solutions for very specific industries — proven, live systems you can adopt quickly. Our solution library continues to expand, from Travel Agencies to Dental Clinics to D2C Brands.
+              In addition to the general categories above, we've already built turnkey Zoho solutions for very specific industries: proven, live systems you can adopt quickly. Our solution library continues to expand, from Travel Agencies to Dental Clinics to D2C Brands.
             </p>
           </div>
           <div className="col-lg-4 text-lg-end mt-3 mt-lg-0 d-none d-lg-block">
-            <a href="#contact" className="link-reveal">
+            <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="link-reveal">
               Request a custom solution page <i className="bi bi-arrow-right" />
             </a>
           </div>
@@ -144,7 +146,7 @@ export default function SolutionLibrary() {
 
                 <h3 style={{
                   fontSize: '1.16rem', fontWeight: 800, marginBottom: 12,
-                  color: '#0b1220', fontFamily: 'Plus Jakarta Sans,sans-serif',
+                  color: '#0b1220', fontFamily: 'inter Sans,sans-serif',
                   lineHeight: 1.32, letterSpacing: '-0.012em', position: 'relative',
                 }}>{s.title}</h3>
 
@@ -169,10 +171,10 @@ export default function SolutionLibrary() {
                   ))}
                 </div>
 
-                <a href={s.status === 'LIVE' ? '#contact' : '#contact'} className="sl-cta" style={{
+                <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="sl-cta" style={{
                   display: 'inline-flex', alignItems: 'center', gap: 8,
                   fontSize: '0.86rem', fontWeight: 700, color: s.color,
-                  textDecoration: 'none', fontFamily: 'Plus Jakarta Sans,sans-serif',
+                  textDecoration: 'none', fontFamily: 'inter Sans,sans-serif',
                   transition: 'gap 0.28s var(--ease-out)', marginTop: 'auto', position: 'relative',
                 }}>
                   {s.cta} <i className="bi bi-arrow-right" />
@@ -204,18 +206,18 @@ export default function SolutionLibrary() {
                 textTransform: 'uppercase', color: '#f59e0b', marginBottom: 12,
               }}>One partner. Every Zoho stack.</div>
               <h3 style={{
-                color: '#fff', fontFamily: 'Plus Jakarta Sans,sans-serif',
+                color: '#fff', fontFamily: 'inter Sans,sans-serif',
                 fontSize: 'clamp(1.4rem, 2.5vw, 2rem)', marginBottom: 8,
                 lineHeight: 1.2, letterSpacing: '-0.018em',
               }}>
-                Design, build, integrate, train and support — under one Certified Zoho Partner.
+                Design, build, integrate, train and support, all under one Certified Zoho Partner.
               </h3>
               <p style={{ color: 'rgba(255,255,255,0.72)', fontSize: '0.96rem', marginBottom: 0, fontFamily: 'Inter,sans-serif' }}>
                 Founder-led delivery. Documentation-first builds. 30 days of post-launch support. No junior handoffs.
               </p>
             </div>
             <div className="col-lg-4 text-lg-end">
-              <a href="#contact" className="btn-accent ahover">
+              <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="btn-accent ahover" style={{ background: '#dc2626', borderColor: '#dc2626', color: '#fff' }}>
                 Request a custom solution <i className="bi bi-arrow-right" />
               </a>
             </div>

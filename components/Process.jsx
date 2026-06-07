@@ -3,12 +3,12 @@ import { useEffect, useRef } from 'react'
 
 // How ZoFlowX works: 6 steps in 2-6 weeks
 const steps = [
-  { num: '01', icon: 'bi-search',          title: 'Free 30-min Audit',   desc: 'We map how your business runs today, list the gaps and tell you which Zoho apps make sense — no slide deck, no pressure.' },
+  { num: '01', icon: 'bi-search',          title: 'Free 30-min Audit',   desc: 'We map how your business runs today, list the gaps and tell you which Zoho apps make sense, no slide deck, no pressure.' },
   { num: '02', icon: 'bi-clipboard-data',  title: 'Stack Recommendation',desc: 'A clean recommendation: which apps you need now, which to add later, which to skip. With a clear, fixed-scope quote.' },
-  { num: '03', icon: 'bi-easel2-fill',     title: 'Configuration Design',desc: 'We design the workflows, fields, automations and roles around your real process — not the textbook one. You approve before we touch anything.' },
-  { num: '04', icon: 'bi-hammer',          title: 'Build & Migrate',     desc: 'Our certified team builds the stack and migrates your data — from spreadsheets, HubSpot, Salesforce or legacy tools — cleanly and accurately.' },
-  { num: '05', icon: 'bi-mortarboard',     title: 'Training & Handover', desc: "Admin training, end-user walkthroughs, video documentation. We don't give you a black box — your team owns the system from day one." },
-  { num: '06', icon: 'bi-headset',         title: 'Post-launch Support', desc: '30 days of post-launch support included. After that, retainer or on-demand — your call. We stay one Slack/WhatsApp message away.' },
+  { num: '03', icon: 'bi-easel2-fill',     title: 'Configuration Design',desc: 'We design the workflows, fields, automations and roles around your real process, not the textbook one. You approve before we touch anything.' },
+  { num: '04', icon: 'bi-hammer',          title: 'Build & Migrate',     desc: 'Our certified team builds the stack and migrates your data from spreadsheets, HubSpot, Salesforce or legacy tools, cleanly and accurately.' },
+  { num: '05', icon: 'bi-mortarboard',     title: 'Training & Handover', desc: "Admin training, end-user walkthroughs, video documentation. We don't give you a black box. Your team owns the system from day one." },
+  { num: '06', icon: 'bi-headset',         title: 'Post-launch Support', desc: '30 days of post-launch support included. After that, retainer or on-demand, your call. We stay one Slack/WhatsApp message away.' },
 ]
 
 const STEP_COLORS = [
@@ -60,21 +60,21 @@ export default function Process() {
             </span>
           </div>
           <h2 style={{
-            fontFamily: 'Plus Jakarta Sans,sans-serif',
+            fontFamily: 'inter Sans,sans-serif',
             fontSize: 'clamp(2rem, 4.3vw, 3.15rem)', fontWeight: 800,
             color: '#fff', marginBottom: 18, letterSpacing: '-0.024em', lineHeight: 1.08,
           }}>
             From kickoff to <span style={{
               background: 'linear-gradient(95deg, #93c5fd, #fca5a5, #fcd34d)',
               WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text',
-            }}>go-live</span> — in 2 to 6 weeks
+            }}>go-live</span> in 2 to 6 weeks
           </h2>
           <p style={{
             color: 'rgba(255,255,255,0.74)', fontSize: '1.04rem',
             maxWidth: 760, margin: '0 auto',
             fontFamily: 'Inter,sans-serif', lineHeight: 1.72,
           }}>
-            We've shipped Zoho implementations across 25+ industries. The process is simple, predictable, and built to keep you in control at every step. Custom Creator builds run 6–10 weeks.
+            We've shipped Zoho implementations across 25+ industries. The process is simple, predictable, and built to keep you in control at every step. Custom Creator builds run 6 to 10 weeks.
           </p>
         </div>
 
@@ -101,8 +101,8 @@ export default function Process() {
                   }}>
                     <i className={`bi ${s.icon}`} />
                   </div>
-                  <div style={{ fontFamily: 'Plus Jakarta Sans,sans-serif', fontSize: '0.72rem', fontWeight: 800, color: '#f59e0b', letterSpacing: 2.2, marginBottom: 6 }}>STEP {s.num}</div>
-                  <h3 style={{ fontFamily: 'Plus Jakarta Sans,sans-serif', fontSize: '1.12rem', fontWeight: 800, color: '#fff', marginBottom: 10, lineHeight: 1.3 }}>{s.title}</h3>
+                  <div style={{ fontFamily: 'inter Sans,sans-serif', fontSize: '0.72rem', fontWeight: 800, color: '#f59e0b', letterSpacing: 2.2, marginBottom: 6 }}>STEP {s.num}</div>
+                  <h3 style={{ fontFamily: 'inter Sans,sans-serif', fontSize: '1.12rem', fontWeight: 800, color: '#fff', marginBottom: 10, lineHeight: 1.3 }}>{s.title}</h3>
                   <p style={{ fontSize: '0.9rem', color: 'rgba(255,255,255,0.72)', lineHeight: 1.65, fontFamily: 'Inter,sans-serif', padding: '0 12px', marginBottom: 0 }}>{s.desc}</p>
                 </div>
               )
@@ -130,8 +130,8 @@ export default function Process() {
                   }}>
                     <i className={`bi ${s.icon}`} />
                   </div>
-                  <div style={{ fontFamily: 'Plus Jakarta Sans,sans-serif', fontSize: '0.72rem', fontWeight: 800, color: '#f59e0b', letterSpacing: 2.2, marginBottom: 6 }}>STEP {s.num}</div>
-                  <h3 style={{ fontFamily: 'Plus Jakarta Sans,sans-serif', fontSize: '1.12rem', fontWeight: 800, color: '#fff', marginBottom: 10, lineHeight: 1.3 }}>{s.title}</h3>
+                  <div style={{ fontFamily: 'inter Sans,sans-serif', fontSize: '0.72rem', fontWeight: 800, color: '#f59e0b', letterSpacing: 2.2, marginBottom: 6 }}>STEP {s.num}</div>
+                  <h3 style={{ fontFamily: 'inter Sans,sans-serif', fontSize: '1.12rem', fontWeight: 800, color: '#fff', marginBottom: 10, lineHeight: 1.3 }}>{s.title}</h3>
                   <p style={{ fontSize: '0.9rem', color: 'rgba(255,255,255,0.72)', lineHeight: 1.65, fontFamily: 'Inter,sans-serif', padding: '0 12px', marginBottom: 0 }}>{s.desc}</p>
                 </div>
               )
@@ -164,8 +164,8 @@ export default function Process() {
                   <i className={`bi ${s.icon}`} />
                 </div>
                 <div style={{ paddingTop: 6 }}>
-                  <div style={{ fontFamily: 'Plus Jakarta Sans,sans-serif', fontSize: '0.7rem', fontWeight: 800, color: '#f59e0b', letterSpacing: 2.2, marginBottom: 4 }}>STEP {s.num}</div>
-                  <h3 style={{ fontFamily: 'Plus Jakarta Sans,sans-serif', fontSize: '1.1rem', fontWeight: 800, color: '#fff', marginBottom: 6 }}>{s.title}</h3>
+                  <div style={{ fontFamily: 'inter Sans,sans-serif', fontSize: '0.7rem', fontWeight: 800, color: '#f59e0b', letterSpacing: 2.2, marginBottom: 4 }}>STEP {s.num}</div>
+                  <h3 style={{ fontFamily: 'inter Sans,sans-serif', fontSize: '1.1rem', fontWeight: 800, color: '#fff', marginBottom: 6 }}>{s.title}</h3>
                   <p style={{ fontSize: '0.9rem', color: 'rgba(255,255,255,0.7)', lineHeight: 1.6, fontFamily: 'Inter,sans-serif' }}>{s.desc}</p>
                 </div>
               </div>
@@ -178,7 +178,13 @@ export default function Process() {
             color: 'rgba(255,255,255,0.74)', fontFamily: 'Inter,sans-serif',
             fontSize: '0.95rem', marginBottom: 18,
           }}>Ready to take the first step? The free audit is on us.</p>
-          <a href="#contact" className="btn-accent ahover">
+          <a
+            href="https://arul-zoflowx.zohobookings.in/#/Zoho_Consultation"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-accent ahover"
+            style={{ background: '#dc2626', borderColor: '#dc2626', boxShadow: '0 14px 32px rgba(220,38,38,0.30)' , color:"white"}}
+          >
             Start my Zoho project <i className="bi bi-arrow-right" />
           </a>
         </div>

@@ -72,7 +72,7 @@ export default function CaseStudies() {
           <div className="col-lg-8">
             <div className="section-label">Case Studies</div>
             <h2 className="section-title">
-              Real builds. <span className="grad-blue-red">Real results</span>
+              Business Growth <span className="grad-blue-red"> Stories with Zoho</span>
             </h2>
             <p className="section-sub">
               Every project ZoFlowX takes on ends in a measurable change — faster operations, cleaner data, better margins. Here's what that looks like in practice.
@@ -147,14 +147,14 @@ export default function CaseStudies() {
                 </div>
 
                 <div style={{
-                  fontFamily: 'Plus Jakarta Sans,sans-serif', fontWeight: 800,
+                  fontFamily: 'inter Sans,sans-serif', fontWeight: 800,
                   fontSize: '0.84rem', color: '#64748b', marginBottom: 6,
                   letterSpacing: '0.02em',
                 }}>{c.company}</div>
 
                 <h3 style={{
                   fontSize: '1.08rem', fontWeight: 800, marginBottom: 12,
-                  color: '#0b1220', fontFamily: 'Plus Jakarta Sans,sans-serif',
+                  color: '#0b1220', fontFamily: 'inter Sans,sans-serif',
                   lineHeight: 1.32, letterSpacing: '-0.012em',
                 }}>{c.headline}</h3>
 
@@ -174,7 +174,7 @@ export default function CaseStudies() {
                       borderRight: mi < marr.length - 1 ? '1px solid #f0ece6' : 'none',
                     }}>
                       <div style={{
-                        fontFamily: 'Plus Jakarta Sans,sans-serif', fontWeight: 800,
+                        fontFamily: 'inter Sans,sans-serif', fontWeight: 800,
                         fontSize: '0.98rem', color: c.color, marginBottom: 3, lineHeight: 1.1,
                       }}>{m.value}</div>
                       <div style={{

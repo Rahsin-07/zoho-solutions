@@ -19,14 +19,12 @@ const reviewers = [
   { id: 'RK', color: '#2563eb' },
   { id: 'PM', color: '#10b981' },
   { id: 'SA', color: '#1d4ed8' },
-  { id: 'VN', color: '#d97706' },
-  { id: 'DM', color: '#dc2626' },
 ]
 
 // Stat strip — from the brief
 const heroStats = [
-  { v: '25+', l: 'Industries served',       c: '#2563eb' },
-  { v: '13+yrs', l: 'Hands-on Zoho experience', c: '#dc2626' },
+  { v: '20+', l: 'Industries served',       c: '#2563eb' },
+  { v: '14+yrs', l: 'Hands-on Zoho experience', c: '#dc2626' },
   { v: '3x',  l: 'Faster go-live',          c: '#f59e0b' },
 ]
 
@@ -44,7 +42,7 @@ export default function Hero() {
 
   return (
     <section id="hero" ref={ref} style={{
-      background: 'linear-gradient(160deg, #fafaf7 0%, #f0ece5 100%)',
+      background: 'linear-gradient(135deg, #fdf6ef 0%, #fce9d8 50%, #fbe2cd 100%)',
       padding: '90px 0 80px', position: 'relative', overflow: 'hidden',
     }}>
       {/* Tri-color gradient blobs */}
@@ -82,19 +80,19 @@ export default function Hero() {
               <span>Zoho Authorized Partner · India</span>
               <span style={{ width: 1, height: 14, background: '#e8e3dc' }} />
               <span style={{ color: '#2563eb', fontWeight: 700, display: 'inline-flex', alignItems: 'center', gap: 4 }}>
-                <i className="bi bi-patch-check-fill" /> 25+ Industries
+                <i className="bi bi-patch-check-fill" /> 20+ Industries
               </span>
             </div>
           </div>
 
           <h1 style={{
-            fontFamily: 'Plus Jakarta Sans,sans-serif',
-            fontSize: 'clamp(2.3rem, 5.4vw, 4.05rem)',
-            fontWeight: 800, color: '#0b1220',
+            fontFamily: 'inter Sans,sans-serif',
+            fontSize: 'clamp(2.1rem, 4.4vw, 4.05rem)',
+            fontWeight: 700, color: '#0b1220',
             marginBottom: 22, letterSpacing: '-0.028em', lineHeight: 1.05,
           }}>
             <span className="grad-blue-red">Zoho,</span> built around your industry 
-            <br /> not the <span className="grad-red-yellow">other way around</span>
+            not the <span className="grad-blue-red">other way around</span>
           </h1>
 
           <p style={{
@@ -128,10 +126,16 @@ export default function Hero() {
 
           {/* PRIMARY CTAs */}
           <div style={{ display: 'flex', justifyContent: 'center', gap: 12, flexWrap: 'wrap', marginBottom: 26 }}>
-            <a href="#industries" className="btn-gradient ahover" style={{ padding: '0.94rem 2rem', fontSize: '0.95rem' }}>
+            <a href="#industries" className="ahover" style={{
+              padding: '0.94rem 2rem', fontSize: '0.95rem',
+              background: '#dc2626', color: '#fff', borderRadius: 50,
+              fontWeight: 700, fontFamily: 'Inter,sans-serif', textDecoration: 'none',
+              display: 'inline-flex', alignItems: 'center', gap: 8,
+              boxShadow: '0 10px 26px rgba(220,38,38,0.32)',
+            }}>
               From your industry <i className="bi bi-arrow-right" />
             </a>
-            <a href="#contact" className="btn-white-soft ahover" style={{ padding: '0.86rem 1.9rem', fontSize: '0.95rem' }}>
+            <a href="https://arul-zoflowx.zohobookings.in/#/Zoho_Consultation" target="_blank" rel="noreferrer" className="btn-white-soft ahover" style={{ padding: '0.86rem 1.9rem', fontSize: '0.95rem' }}>
               Book a free audit <i className="bi bi-calendar-check" />
             </a>
           </div>
@@ -150,10 +154,11 @@ export default function Hero() {
             <a href="mailto:info@zoflowx.com" className="hero-action-chip">
               <i className="bi bi-envelope" /> Email
             </a>
-            <a href="#discovery-call" className="hero-action-chip">
+            <a href="https://arul-zoflowx.zohobookings.in/#/Zoho_Consultation" target="_blank" rel="noreferrer" className="hero-action-chip">
               <i className="bi bi-calendar-check" /> Schedule
             </a>
-            <a href="#contact" className="hero-action-chip">
+            {/* Live Chat — link intentionally left empty (wire up to chat widget later) */}
+            <a href="" className="hero-action-chip">
               <i className="bi bi-chat-square-text" /> Live Chat
             </a>
           </div>
@@ -166,145 +171,7 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* INDUSTRY-PICKER VISUAL — premium anchor, replaces the dashboard mock */}
-        <div className="fade-up" style={{
-          marginTop: 56, maxWidth: 980, marginLeft: 'auto', marginRight: 'auto',
-          padding: '0 8px',
-        }}>
-          <div style={{
-            background: '#fff', borderRadius: 22, padding: '22px 22px 24px',
-            border: '1px solid #e8e3dc',
-            boxShadow: '0 30px 80px rgba(11,18,32,0.12), 0 6px 20px rgba(11,18,32,0.04)',
-            position: 'relative', overflow: 'hidden',
-          }}>
-            <div aria-hidden style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 4, background: 'var(--grad-tri)' }} />
-
-            {/* Mock browser top bar */}
-            <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 18 }}>
-              <span style={{ width: 10, height: 10, borderRadius: '50%', background: '#ef4444' }} />
-              <span style={{ width: 10, height: 10, borderRadius: '50%', background: '#f59e0b' }} />
-              <span style={{ width: 10, height: 10, borderRadius: '50%', background: '#10b981' }} />
-              <div style={{
-                marginLeft: 14, padding: '5px 14px', background: '#f6f1ea',
-                border: '1px solid #e8e3dc', borderRadius: 8,
-                fontFamily: 'JetBrains Mono,monospace', fontSize: '0.72rem', color: '#64748b',
-                display: 'inline-flex', alignItems: 'center', gap: 8, flex: 1,
-              }}>
-                <i className="bi bi-lock-fill" style={{ fontSize: '0.7rem', color: '#10b981' }} />
-                zoflowx.com / zoho-solutions
-              </div>
-              <span style={{
-                fontFamily: 'JetBrains Mono,monospace', fontSize: '0.66rem',
-                color: '#94a3b8', whiteSpace: 'nowrap',
-                display: 'inline-flex', alignItems: 'center', gap: 6,
-              }}>
-                <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#10b981', animation: 'pulse-soft 2.4s ease infinite' }} />
-                Live
-              </span>
-            </div>
-
-            {/* Industry tiles preview (6 sample tiles) — responsive 2-col on mobile, 3-col on md+ */}
-            <div style={{ marginBottom: 14 }}>
-              <div className="row g-2">
-                {[
-                  { l: 'HR',           v: 'Recruit · People · Forms',   c: '#2563eb', icon: 'bi-people-fill' },
-                  { l: 'Healthcare',   v: 'Bookings · Records · Billing', c: '#dc2626', icon: 'bi-heart-pulse-fill' },
-                  { l: 'Manufacturing',v: 'Inventory · Vendors · PO',     c: '#f59e0b', icon: 'bi-gear-wide-connected' },
-                  { l: 'Real Estate',  v: 'Listings · Agents · Walk-ins', c: '#2563eb', icon: 'bi-buildings' },
-                  { l: 'D2C / Retail', v: 'Orders · Stock · Payments',    c: '#dc2626', icon: 'bi-bag-fill' },
-                  { l: 'Travel',       v: 'Bookings · Itinerary · CRM',   c: '#f59e0b', icon: 'bi-airplane-fill' },
-                ].map(k => (
-                  <div key={k.l} className="col-6 col-md-4">
-                    <div style={{
-                      background: '#fafaf7', border: '1px solid #e8e3dc', borderRadius: 12,
-                      padding: '12px 12px', position: 'relative',
-                      display: 'flex', alignItems: 'center', gap: 10, height: '100%',
-                    }}>
-                      <div style={{
-                        width: 36, height: 36, borderRadius: 10,
-                        background: `${k.c}15`, color: k.c,
-                        display: 'flex', alignItems: 'center', justifyContent: 'center',
-                        fontSize: '1rem', flexShrink: 0,
-                      }}>
-                        <i className={`bi ${k.icon}`} />
-                      </div>
-                      <div style={{ minWidth: 0, flex: 1 }}>
-                        <div style={{ fontFamily: 'Plus Jakarta Sans,sans-serif', fontWeight: 800, fontSize: '0.82rem', color: '#0b1220', letterSpacing: '-0.012em', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{k.l}</div>
-                        <div style={{ fontSize: '0.62rem', fontWeight: 500, color: '#64748b', fontFamily: 'Inter,sans-serif', marginTop: 2, lineHeight: 1.4, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{k.v}</div>
-                      </div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            {/* Status row — responsive: stack on mobile, side-by-side on md+ */}
-            <div className="row g-2">
-              {/* Stack composition bar */}
-              <div className="col-12 col-md-8">
-                <div style={{
-                  background: '#fafaf7', border: '1px solid #e8e3dc', borderRadius: 12,
-                  padding: '14px 16px', height: '100%',
-                }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
-                  <span style={{ fontFamily: 'Plus Jakarta Sans,sans-serif', fontWeight: 800, fontSize: '0.8rem', color: '#0b1220' }}>Stack composition (sample)</span>
-                  <span style={{ fontFamily: 'JetBrains Mono,monospace', fontSize: '0.64rem', color: '#94a3b8' }}>D2C build ▾</span>
-                </div>
-                <div style={{ display: 'flex', alignItems: 'flex-end', gap: 6, height: 80 }}>
-                  {[
-                    { h: 96, l: 'CRM', c: '#2563eb' },
-                    { h: 78, l: 'Inv',  c: '#dc2626' },
-                    { h: 86, l: 'Books',c: '#f59e0b' },
-                    { h: 64, l: 'Desk', c: '#2563eb' },
-                    { h: 72, l: 'Camp', c: '#dc2626' },
-                    { h: 58, l: 'Subs', c: '#f59e0b' },
-                    { h: 80, l: 'Flow', c: '#2563eb' },
-                    { h: 50, l: 'Sign', c: '#dc2626' },
-                  ].map((b, i) => (
-                    <div key={i} style={{
-                      flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4,
-                    }}>
-                      <div style={{
-                        width: '100%', height: `${b.h}%`, borderRadius: '6px 6px 2px 2px',
-                        background: `linear-gradient(180deg, ${b.c}, ${b.c}aa)`,
-                        animation: `count-up 0.6s var(--ease-spring) backwards`,
-                        animationDelay: `${i * 0.05}s`,
-                      }} />
-                      <span style={{ fontFamily: 'JetBrains Mono,monospace', fontSize: '0.56rem', color: '#94a3b8' }}>{b.l}</span>
-                    </div>
-                  ))}
-                </div>
-                </div>
-              </div>
-
-              {/* Donut: Build status */}
-              <div className="col-12 col-md-4">
-                <div style={{
-                  background: '#fafaf7', border: '1px solid #e8e3dc', borderRadius: 12,
-                  padding: '14px 16px', height: '100%',
-                  display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center',
-                }}>
-                  <span style={{ fontFamily: 'Plus Jakarta Sans,sans-serif', fontWeight: 800, fontSize: '0.8rem', color: '#0b1220', alignSelf: 'flex-start', marginBottom: 10 }}>Solution status</span>
-                  <svg width="80" height="80" viewBox="0 0 36 36" style={{ transform: 'rotate(-90deg)' }} aria-hidden>
-                    <circle cx="18" cy="18" r="14" fill="none" stroke="#e8e3dc" strokeWidth="4" />
-                    <circle cx="18" cy="18" r="14" fill="none" stroke="#2563eb" strokeWidth="4" strokeDasharray="40 88" strokeLinecap="round" style={{ animation: 'count-up 0.8s var(--ease-out) backwards' }} />
-                    <circle cx="18" cy="18" r="14" fill="none" stroke="#dc2626" strokeWidth="4" strokeDasharray="22 88" strokeDashoffset="-40" strokeLinecap="round" style={{ animation: 'count-up 0.9s var(--ease-out) 0.1s backwards' }} />
-                    <circle cx="18" cy="18" r="14" fill="none" stroke="#f59e0b" strokeWidth="4" strokeDasharray="26 88" strokeDashoffset="-62" strokeLinecap="round" style={{ animation: 'count-up 1s var(--ease-out) 0.2s backwards' }} />
-                  </svg>
-                  <div style={{ display: 'flex', gap: 10, marginTop: 8, flexWrap: 'wrap', justifyContent: 'center' }}>
-                    {[['#2563eb','Live'], ['#dc2626','In progress'], ['#f59e0b','Coming soon']].map(([c, l]) => (
-                      <span key={l} style={{ display: 'inline-flex', alignItems: 'center', gap: 4, fontSize: '0.6rem', color: '#64748b', fontFamily: 'Inter,sans-serif' }}>
-                        <span style={{ width: 6, height: 6, borderRadius: '50%', background: c }} /> {l}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* HERO STATS STRIP — 25+ / 13+ / 3x */}
+        {/* HERO STATS STRIP — 20+ / 14+ / 3x */}
         <div className="fade-up" style={{
           marginTop: 40, maxWidth: 1080, marginLeft: 'auto', marginRight: 'auto',
         }}>
@@ -328,7 +195,7 @@ export default function Hero() {
                 position: 'relative',
               }}>
                 <div style={{
-                  fontFamily: 'Plus Jakarta Sans,sans-serif',
+                  fontFamily: 'inter Sans,sans-serif',
                   fontSize: 'clamp(1.8rem, 2.8vw, 2.4rem)',
                   fontWeight: 800, color: s.c, lineHeight: 1, marginBottom: 8,
                 }}>{s.v}</div>
